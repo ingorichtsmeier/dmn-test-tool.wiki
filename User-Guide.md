@@ -14,7 +14,7 @@ Each line under the header is one evaluation. An input cell can only have one va
 
 The DMN evaluator has either a graphical user interface to support modeling or a command line interface to use it in test frameworks
 
-### Grahical user interface
+### Graphical user interface
 
 Open the GUI by double clicking the dmn-evaluator.jar. Upload the dmn table by selecting the file on your hard drive.
 Upload the excel file with the expected values by selecting them on the hard drive.
