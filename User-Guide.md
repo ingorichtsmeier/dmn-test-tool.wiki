@@ -6,9 +6,11 @@ The decison must be a DMN decision, modeled with the Camunda Modeler.
 
 The expected values must be collected in an excel spread sheet. The first line is the header and must match the [Input Labels](https://docs.camunda.org/manual/latest/reference/dmn11/decision-table/input/#input-label) and the [Output Labels](https://docs.camunda.org/manual/latest/reference/dmn11/decision-table/output/#output-label). The output lables must start with "Expected: " to differentiate them from the input values.
 
+![excel example](https://github.com/ingorichtsmeier/dmn-test-tool/blob/master/dmn-excel-tester/documentation/excel-example.png)
+
 Each line under the header is one evaluation. An input cell can only have one value. If the hitpolicy is COLLECT, the values of the output cell are seperated by a ';' (semicolon).
 
-![excel example](https://github.com/ingorichtsmeier/dmn-test-tool/blob/master/dmn-excel-tester/documentation/excel-example.png)
+![COLLECT example](https://github.com/ingorichtsmeier/dmn-test-tool/blob/master/dmn-excel-tester/documentation/expected-values-collect.png)
 
 ## Evaluate the expected values
 
