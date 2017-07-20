@@ -25,4 +25,6 @@ Press 'Evaluate' and inspect the result of all evaluated rules.
 
 ![DMN Evaluator](https://github.com/ingorichtsmeier/dmn-test-tool/blob/master/dmn-excel-tester/documentation/dmn-evaluator.png)
 
+### Prerequisites
 
+- Java 8
